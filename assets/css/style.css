@@ -1,0 +1,84 @@
+/* Simple warm-toned CSS */
+:root {
+    --bg-color: #fffaf3;
+    --text-color: #3e2723;
+    --accent-color: #d7ccc8;
+    --header-bg: #8d6e63;
+    --header-text: #fffaf3;
+    --section-bg: #fff8f0;
+    --section-border: #d7ccc8;
+}
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+header {
+    background-color: var(--header-bg);
+    color: var(--header-text);
+    padding: 1rem;
+    text-align: center;
+}
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 0.5rem;
+}
+nav a {
+    color: var(--header-text);
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+main {
+    padding: 2rem;
+    max-width: 960px;
+    margin: auto;
+}
+section {
+    margin-bottom: 2rem;
+    background-color: var(--section-bg);
+    border-left: 4px solid var(--section-border);
+    padding: 1.5rem;
+    border-radius: 0 8px 8px 0;
+}
+section h2 {
+    color: var(--accent-color);
+    border-bottom: 2px solid var(--accent-color);
+    padding-bottom: 0.3rem;
+    margin-top: 0;
+}
+.farm-photos .gallery {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+.farm-photos img {
+    max-width: 45%;
+    height: auto;
+    border: 3px solid var(--accent-color);
+    border-radius: 8px;
+}
+.family-tree ul {
+    line-height: 1.8;
+}
+.family-tree p {
+    margin-bottom: 1rem;
+}
+footer {
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.9rem;
+    color: #5d4037;
+}
